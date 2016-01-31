@@ -1,7 +1,8 @@
 ## 更新历史
 
 **2016.01.28 v3.7.3**
- 修正 Stable/Beta/Dev/Canary 分支的更新问题。
+
+修正 Stable/Beta/Dev/Canary 分支的更新问题。
 
 **2015.11.05 v3.7**
  1. 修正64位MyChrome找不到本地安装版Chrome的问题。
